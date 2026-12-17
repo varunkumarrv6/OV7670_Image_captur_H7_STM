@@ -2,7 +2,7 @@
 
 Capture still images from an OV7670 camera module (no FIFO) with the STM32H755's DCMI peripheral and DMA, then send them over UART to a Python viewer on a PC.
 
-Status: Implemented, not fully validated. On a NUCLEO-H755ZI-Q it captures a recognisable 320×240 RGB565 image, but recent frames are 480 bytes short (638 instead of 640 bytes per line), see [Limitations](#limitations).
+Captures a recognisable 320×240 RGB565 image on a NUCLEO-H755ZI-Q. Recent frames are 480 bytes short (638 instead of 640 bytes per line), see [Limitations](#limitations).
 
 ![Project infographic](images/ov7670-infographic.png)
 
